@@ -108,6 +108,8 @@ generateBtn.addEventListener('click', async () => {
     generateBtn.disabled = false;
     generateBtn.innerHTML = '<span>GERAR NOVA PALETA</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 1-9 9 9 9 0 0 1-9-9 9 9 0 0 1 9-9c.64 0 1.26.06 1.86.18"></path><path d="M16 8l4 4-4 4"></path></svg>';
 });
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1420769990847236"
+     crossorigin="anonymous"></script>
 
 // Inicialização
 renderPalette(initialColors);
